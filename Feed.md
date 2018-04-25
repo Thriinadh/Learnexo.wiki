@@ -3,12 +3,12 @@
 ### unanswered questions
 
 * get **unanswered questions** tagged in interests
-* based on history
-* requested
-* asked by related people 
-*  based on timing
 * based on related topics
+* requested to the logged in user
+* asked by related people 
 * based on priority profiles
+* based on history, timing
+
 
 ***
 
@@ -21,7 +21,6 @@
 1. based on timing
 1. based on related topics
 1. based on priority profiles
-
 
 
 ********************
