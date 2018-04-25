@@ -9,6 +9,9 @@ get unanswered questions based on timing
 * get unanswered questions based on related topics
 * get unanswered questions based on priority profiles
 
+***
+
+
 1. get answers tagged in interests
 1. get answers answered by related people (Following, Following of Following, nearby, visited profiles, top profiles, ...)
 1. get answers related to history
@@ -17,6 +20,10 @@ get unanswered questions based on timing
 1. get answers based on timing
 1. get answers based on related topics
 1. get answers based on priority profiles
+
+
+***
+
 
 ********************
 * Interests, more likes, shares, comments, bookmarks
