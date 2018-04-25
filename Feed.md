@@ -1,5 +1,7 @@
 ## **Questions**
 
+### unanswered questions
+
 * get unanswered questions tagged in interests
 * get unanswered questions asked by following
 * get unanswered questions based on history
@@ -11,7 +13,7 @@ get unanswered questions based on timing
 
 ***
 
-
+### answers
 1. get answers tagged in interests
 1. get answers answered by related people (Following, Following of Following, nearby, visited profiles, top profiles, ...)
 1. get answers related to history
@@ -22,10 +24,9 @@ get unanswered questions based on timing
 1. get answers based on priority profiles
 
 
-***
-
 
 ********************
+### Notes
 * Interests, more likes, shares, comments, bookmarks
 * Based on his history, check his timing of usage
 * related topics to follow
