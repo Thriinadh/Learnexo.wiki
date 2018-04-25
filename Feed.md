@@ -3,7 +3,6 @@
 ### unanswered questions
 
 * get **unanswered questions** tagged in interests
-* asked by following
 * based on history
 * requested
 * asked by related people 
