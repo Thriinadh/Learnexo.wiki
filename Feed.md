@@ -1,6 +1,20 @@
-## **Questions**
+## Posts
+1. get **posts** tagged in interests, based on related topics
+1. posted by related people (Following, Following of Following, nearby, visited profiles, top profiles, priority profiles ...)
+1. involved by related people in _Like_ division
+1. with more likes, comments, shares, bookmarks and views (_Like_ division)
+1. related to history, timing
 
-### unanswered questions
+## Answers
+1. get **Answers** tagged in interests, based on related topics
+1. Answered by related people (Following, Following of Following, nearby, visited profiles, top profiles, priority profiles ...)
+1. involved by related people in _Like_ division
+1. with more likes, comments, shares, bookmarks and views (_Like_ division)
+1. related to history, timing
+
+## Questions
+
+### Unanswered questions
 
 * get **unanswered questions** tagged in interests
 * based on related topics
@@ -12,18 +26,6 @@
 
 ***
 
-### answers
-1. get **answers** tagged in interests
-1. answered by related people (Following, Following of Following, nearby, visited profiles, top profiles, ...)
-1. related to history
-1. with more likes, comments, shares, bookmarks and views (_Like_ division)
-1. involved by related people in _Like_ division
-1. based on timing
-1. based on related topics
-1. based on priority profiles
-
-
-********************
 ### Notes
 * related people = (Following, Following of Following, nearby, visited profiles, top profiles, ...)
 * Interests, more likes, shares, comments, bookmarks
@@ -34,4 +36,3 @@
 * his followers posts and friends posts
 * news and girls
 * priority profiles
-*********************
